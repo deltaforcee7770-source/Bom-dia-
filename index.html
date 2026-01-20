@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Alerta do Sistema</title>
+</head>
+<body style="
+  margin:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:100vh;
+  font-family:monospace;
+  background:#020617;
+  color:#22c55e;
+  text-align:center;
+">
+  <div>
+    <h1>🛑 ALERTA DO SISTEMA</h1>
+
+    <p id="typing"></p>
+
+    <button
+      id="btn"
+      onclick="mostrarMensagem()"
+      style="
+        display:none;
+        margin-top:20px;
+        padding:12px 20px;
+        font-size:1em;
+        border:none;
+        border-radius:8px;
+        background:#ef4444;
+        color:white;
+        cursor:pointer;
+      "
+    >
+      Clique aqui Thaynara ❤️
+    </button>
+
+    <div id="final" style="display:none;margin-top:20px;color:#f87171;">
+      <p>❤️ Bom dia, meu amor ❤️</p>
+      <p>
+        Saiba que você é meu primeiro pensamento quando acordo  
+        e o último quando vou dormir.
+      </p>
+      <p>
+        E mesmo assim você insiste em passear  
+        pela minha mente o dia todinho ❤️
+      </p>
+      <p>
+        Estou com muita saudade  
+        e com muita vontade de você, gatinha ❤️
+      </p>
+      <p><strong>CORAÇÃO INVADIDO ❤️</strong></p>
+    </div>
+  </div>
+
+  <script>
+    const texto = [
+      "> Sistema acessado com sucesso...",
+      "> Pensamento prioritário detectado...",
+      "> Usuária identificada: Thaynara ❤️",
