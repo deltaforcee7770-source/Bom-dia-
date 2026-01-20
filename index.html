@@ -57,7 +57,43 @@
   </div>
 
   <script>
-    const texto = [
+    const linhas = [
       "> Sistema acessado com sucesso...",
       "> Pensamento prioritário detectado...",
       "> Usuária identificada: Thaynara ❤️",
+      "> Inicializando mensagem..."
+    ];
+
+    let linhaAtual = 0;
+    let caractere = 0;
+    const velocidadeDigitacao = 20;
+
+    const typing = document.getElementById("typing");
+    const btn = document.getElementById("btn");
+
+    function digitar() {
+      if (linhaAtual < linhas.length) {
+        if (caractere < linhas[linhaAtual].length) {
+          typing.innerHTML += linhas[linhaAtual].charAt(caractere);
+          caractere++;
+          setTimeout(digitar, velocidadeDigitacao);
+        } else {
+          typing.innerHTML += "<br>";
+          linhaAtual++;
+          caractere = 0;
+          setTimeout(digitar, 400);
+        }
+      } else {
+        btn.style.display = "inline-block";
+      }
+    }
+
+    function mostrarMensagem() {
+      document.getElementById("final").style.display = "block";
+      btn.style.display = "none";
+    }
+
+    digitar();
+  </script>
+</body>
+</html>
